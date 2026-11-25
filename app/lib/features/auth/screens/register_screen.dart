@@ -8,6 +8,7 @@ import '../../../../shared/theme/app_theme.dart';
 import '../../../../core/localization/app_localizations.dart';
 import '../../../../shared/widgets/kuwaitsouq_logo.dart';
 import '../../../../shared/widgets/app_back_button.dart';
+import '../../../../shared/widgets/language_toggle_button.dart';
 
 class RegisterScreen extends StatefulWidget {
   const RegisterScreen({super.key});
@@ -101,6 +102,14 @@ class _RegisterScreenState extends State<RegisterScreen> {
         backgroundColor: AppTheme.surfaceWhite,
         elevation: 0,
         leading: const AppBackButton(fallbackRoute: '/login'),
+        actions: const [
+          Padding(
+            padding: EdgeInsetsDirectional.only(end: 16),
+            child: Center(
+              child: LanguageToggleButton(compact: true),
+            ),
+          ),
+        ],
       ),
       body: SingleChildScrollView(
         padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 12),

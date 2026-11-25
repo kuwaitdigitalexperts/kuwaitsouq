@@ -10,6 +10,7 @@ import '../../../../core/constants/country_codes.dart';
 import '../../../../shared/theme/app_theme.dart';
 import '../../../../shared/widgets/kuwaitsouq_logo.dart';
 import '../../../../shared/widgets/country_picker_bottom_sheet.dart';
+import '../../../../shared/widgets/language_toggle_button.dart';
 import '../../../../core/localization/app_localizations.dart';
 
 class LoginScreen extends StatefulWidget {
@@ -404,6 +405,14 @@ class _LoginScreenState extends State<LoginScreen> {
             }
           },
         ),
+        actions: const [
+          Padding(
+            padding: EdgeInsetsDirectional.only(end: 16),
+            child: Center(
+              child: LanguageToggleButton(compact: true),
+            ),
+          ),
+        ],
       ),
       body: SafeArea(
         child: Column(

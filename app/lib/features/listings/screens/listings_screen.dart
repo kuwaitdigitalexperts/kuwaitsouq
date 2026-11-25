@@ -8,6 +8,7 @@ import '../../../../core/providers/auth_provider.dart';
 import '../../../../shared/theme/app_theme.dart';
 import '../../../../shared/widgets/auth_bottom_sheet.dart';
 import '../../../../shared/widgets/app_back_button.dart';
+import '../../../../shared/widgets/language_toggle_button.dart';
 import '../../ads/widgets/ad_card.dart';
 
 class ListingsScreen extends StatefulWidget {
@@ -49,6 +50,14 @@ class _ListingsScreenState extends State<ListingsScreen> {
               fontSize: 18,
             ),
           ),
+          actions: const [
+            Padding(
+              padding: EdgeInsetsDirectional.only(end: 14),
+              child: Center(
+                child: LanguageToggleButton(compact: true),
+              ),
+            ),
+          ],
         ),
         body: Center(
           child: Padding(
@@ -120,6 +129,10 @@ class _ListingsScreenState extends State<ListingsScreen> {
           ),
         ),
         actions: [
+          const Center(
+            child: LanguageToggleButton(compact: true),
+          ),
+          const SizedBox(width: 4),
           // Support Phone (+965)
           IconButton(
             icon: const Icon(Icons.phone_outlined, color: Color(0xFF2563EB)),

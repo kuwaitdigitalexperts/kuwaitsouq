@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import '../../../../shared/widgets/kuwaitsouq_logo.dart';
+import '../../../../shared/widgets/language_toggle_button.dart';
 import '../../../../core/localization/app_localizations.dart';
 
 class WelcomeScreen extends StatelessWidget {
@@ -35,7 +36,12 @@ class WelcomeScreen extends StatelessWidget {
               padding: const EdgeInsets.symmetric(horizontal: 24.0, vertical: 20),
               child: Column(
                 children: [
-                  const SizedBox(height: 20),
+                  // Top Row: Language Toggle
+                  const Align(
+                    alignment: AlignmentDirectional.topEnd,
+                    child: LanguageToggleButton(isLight: true, compact: false),
+                  ),
+                  const SizedBox(height: 12),
 
                   // KuwaitSouq Logo
                   const KuwaitSouqLogo(

@@ -6,6 +6,7 @@ import '../../../../core/providers/auth_provider.dart';
 import '../../../../shared/theme/app_theme.dart';
 import '../../../../shared/widgets/app_back_button.dart';
 import '../../../../shared/widgets/auth_bottom_sheet.dart';
+import '../../../../shared/widgets/language_toggle_button.dart';
 import '../../../../core/localization/app_localizations.dart';
 
 class ConversationsScreen extends StatefulWidget {
@@ -49,6 +50,14 @@ class _ConversationsScreenState extends State<ConversationsScreen> {
               fontWeight: FontWeight.bold,
             ),
           ),
+          actions: const [
+            Padding(
+              padding: EdgeInsetsDirectional.only(end: 14),
+              child: Center(
+                child: LanguageToggleButton(compact: true),
+              ),
+            ),
+          ],
         ),
         body: Center(
           child: Padding(
@@ -134,6 +143,14 @@ class _ConversationsScreenState extends State<ConversationsScreen> {
             fontWeight: FontWeight.bold,
           ),
         ),
+        actions: const [
+          Padding(
+            padding: EdgeInsetsDirectional.only(end: 14),
+            child: Center(
+              child: LanguageToggleButton(compact: true),
+            ),
+          ),
+        ],
       ),
       body: chat.loading
           ? const Center(child: CircularProgressIndicator(color: Color(0xFF2563EB)))

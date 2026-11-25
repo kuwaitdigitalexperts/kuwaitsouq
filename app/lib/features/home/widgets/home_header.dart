@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../../../../core/localization/app_localizations.dart';
 import '../../../../shared/theme/app_theme.dart';
 import '../../../../shared/widgets/country_city_picker_modal.dart';
+import '../../../../shared/widgets/language_toggle_button.dart';
 
 class HomeHeader extends StatelessWidget {
   final Map<String, dynamic> currentCountry;
@@ -82,7 +83,12 @@ class HomeHeader extends StatelessWidget {
                     ),
                   ),
 
-                  const SizedBox(width: 10),
+                  const SizedBox(width: 8),
+
+                  // Language Switcher (EN / عربي)
+                  const LanguageToggleButton(isLight: true, compact: true),
+
+                  const SizedBox(width: 8),
 
                   // Share Icon
                   IconButton(

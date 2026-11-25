@@ -11,6 +11,7 @@ import '../../../../shared/theme/app_theme.dart';
 import '../../../../shared/widgets/country_city_picker_modal.dart';
 import '../../../../shared/widgets/auth_bottom_sheet.dart';
 import '../../../../shared/widgets/app_back_button.dart';
+import '../../../../shared/widgets/language_toggle_button.dart';
 
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});
@@ -175,6 +176,11 @@ class ProfileScreen extends StatelessWidget {
           ),
         ),
         actions: [
+          // Language Switcher
+          const Center(
+            child: LanguageToggleButton(compact: true),
+          ),
+          const SizedBox(width: 4),
           // Support Phone
           IconButton(
             icon: const Icon(Icons.phone_outlined, color: Color(0xFF2563EB)),
@@ -328,6 +334,55 @@ class ProfileScreen extends StatelessWidget {
                         padding: const EdgeInsets.symmetric(vertical: 12),
                         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
                         elevation: 0,
+                      ),
+                    ),
+                    const SizedBox(height: 10),
+                    // Quick language toggle inside guest card
+                    InkWell(
+                      onTap: () => l10n.toggleLanguage(),
+                      borderRadius: BorderRadius.circular(12),
+                      child: Container(
+                        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+                        decoration: BoxDecoration(
+                          color: const Color(0xFFF8FAFC),
+                          borderRadius: BorderRadius.circular(12),
+                          border: Border.all(color: const Color(0xFFE2E8F0)),
+                        ),
+                        child: Row(
+                          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                          children: [
+                            Row(
+                              children: [
+                                const Icon(Icons.language, color: Color(0xFF2563EB), size: 18),
+                                const SizedBox(width: 8),
+                                Text(
+                                  context.tr('language_label'),
+                                  style: const TextStyle(
+                                    fontSize: 12.5,
+                                    fontWeight: FontWeight.bold,
+                                    color: AppTheme.textDark,
+                                  ),
+                                ),
+                              ],
+                            ),
+                            Container(
+                              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                              decoration: BoxDecoration(
+                                color: const Color(0xFFEFF6FF),
+                                borderRadius: BorderRadius.circular(8),
+                                border: Border.all(color: const Color(0xFFBFDBFE)),
+                              ),
+                              child: Text(
+                                l10n.isArabic ? 'English' : 'العربية',
+                                style: const TextStyle(
+                                  fontSize: 11.5,
+                                  fontWeight: FontWeight.w900,
+                                  color: Color(0xFF2563EB),
+                                ),
+                              ),
+                            ),
+                          ],
+                        ),
                       ),
                     ),
                   ],

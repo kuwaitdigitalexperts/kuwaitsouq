@@ -6,6 +6,7 @@ import '../../core/localization/app_localizations.dart';
 import '../../core/services/social_auth_service.dart';
 import '../theme/app_theme.dart';
 import 'kuwaitsouq_logo.dart';
+import 'language_toggle_button.dart';
 
 /* 
  * NOTE: Phone Auth is commented out for now as requested.
@@ -262,11 +263,19 @@ class _AuthSheetContentState extends State<_AuthSheetContent> {
             ),
             const SizedBox(height: 14),
 
-            // Header: KuwaitSouq Logo
-            const KuwaitSouqLogo(
-              fontSize: 24.0,
-              isWhite: false,
-              showTagline: false,
+            // Header: KuwaitSouq Logo + Language Switcher
+            const Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              crossAxisAlignment: CrossAxisAlignment.center,
+              children: [
+                SizedBox(width: 48), // Keep logo centered
+                KuwaitSouqLogo(
+                  fontSize: 24.0,
+                  isWhite: false,
+                  showTagline: false,
+                ),
+                LanguageToggleButton(compact: true),
+              ],
             ),
             const SizedBox(height: 12),
 

@@ -7,6 +7,7 @@ import '../../../../core/providers/auth_provider.dart';
 import '../../../../shared/theme/app_theme.dart';
 import '../../../../shared/widgets/auth_bottom_sheet.dart';
 import '../../../../shared/widgets/app_back_button.dart';
+import '../../../../shared/widgets/language_toggle_button.dart';
 import '../../ads/widgets/ad_card.dart';
 
 class CategoriesScreen extends StatefulWidget {
@@ -101,6 +102,9 @@ class _CategoriesScreenState extends State<CategoriesScreen> {
         title: Text(context.tr('categories_title')),
         elevation: 0,
         actions: [
+          const Center(
+            child: LanguageToggleButton(isLight: true, compact: true),
+          ),
           IconButton(
             icon: const Icon(Icons.search, color: Colors.white),
             onPressed: () => context.push('/search'),
