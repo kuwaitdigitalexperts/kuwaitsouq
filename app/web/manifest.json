@@ -1,11 +1,11 @@
 {
-    "name": "KuwaitSouq",
-    "short_name": "KuwaitSouq",
+    "name": "SouqlyKW",
+    "short_name": "SouqlyKW",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#2563EB",
     "theme_color": "#2563EB",
-    "description": "KuwaitSouq - Classifieds marketplace platform for Kuwait and GCC.",
+    "description": "SouqlyKW - Classifieds marketplace platform for Kuwait and GCC.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

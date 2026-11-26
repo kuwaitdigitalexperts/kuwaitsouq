@@ -12,7 +12,7 @@
             {{ ($isRtl ?? true) ? 'سياسة الخصوصية' : 'Privacy Policy' }}
         </h1>
     </div>
-    <span class="text-xs text-slate-400 font-semibold">KuwaitSouq</span>
+    <span class="text-xs text-slate-400 font-semibold">SouqlyKW</span>
 </div>
 
 <div class="max-w-3xl mx-auto px-4 py-8 space-y-8 text-slate-700 leading-relaxed">
@@ -24,15 +24,15 @@
             </div>
             <div>
                 <h2 class="text-lg font-black text-slate-900">
-                    {{ ($isRtl ?? true) ? 'سياسة الخصوصية لتطبيق وموقع كويت سوق' : 'KuwaitSouq Privacy Policy' }}
+                    {{ ($isRtl ?? true) ? 'سياسة الخصوصية لتطبيق وموقع سوقلي كويت (SouqlyKW)' : 'SouqlyKW Privacy Policy' }}
                 </h2>
                 <p class="text-xs text-slate-500 mt-1">
                     {{ ($isRtl ?? true) ? 'آخر تحديث: نوفمبر 2026' : 'Last Updated: November 2026' }}
                 </p>
                 <p class="text-sm text-slate-600 mt-2">
                     {{ ($isRtl ?? true) 
-                        ? 'نحن في كويت سوق (KuwaitSouq) نلتزم بحماية خصوصية مستخدمينا وبياناتهم الشخصية. توضح هذه السياسة كيفية جمع البيانات واستخدامها وحمايتها عند استخدام تطبيق الهاتف أو الموقع الإلكتروني.' 
-                        : 'At KuwaitSouq, we are committed to safeguarding the privacy and security of our users. This policy outlines how we collect, use, and protect your information when you use our mobile app or website.' }}
+                        ? 'نحن في سوقلي كويت (SouqlyKW) نلتزم بحماية خصوصية مستخدمينا وبياناتهم الشخصية. توضح هذه السياسة كيفية جمع البيانات واستخدامها وحمايتها عند استخدام تطبيق الهاتف أو الموقع الإلكتروني.' 
+                        : 'At SouqlyKW, we are committed to safeguarding the privacy and security of our users. This policy outlines how we collect, use, and protect your information when you use our mobile app or website.' }}
                 </p>
             </div>
         </div>

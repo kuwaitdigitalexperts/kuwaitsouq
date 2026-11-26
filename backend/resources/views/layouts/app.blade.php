@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>{{ config('app.name', 'KuwaitSouq') }} - @yield('title', 'Marketplace')</title>
+    <title>{{ config('app.name', 'SouqlyKW') }} - @yield('title', 'Marketplace')</title>
     <link rel="icon" type="image/x-icon" href="{{ asset('favicon.ico') }}">
     <link rel="icon" type="image/png" href="{{ asset('images/favicon.png') }}">
     <link rel="apple-touch-icon" href="{{ asset('images/logo_square.png') }}">
@@ -105,10 +105,10 @@
         <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-6">
             <!-- Brand Logo -->
             <a href="{{ route('home') }}" class="flex items-center gap-3 flex-shrink-0 group">
-                <img src="{{ asset('images/logo_icon.svg') }}" alt="KuwaitSouq Logo" class="w-10 h-10 rounded-xl shadow-xs group-hover:scale-105 transition">
+                <img src="{{ asset('images/favicon.png') }}" alt="SouqlyKW Logo" class="w-10 h-10 rounded-xl shadow-xs group-hover:scale-105 transition">
                 <div>
-                    <span class="text-xl font-black text-slate-900 tracking-tight block leading-tight">Kuwait<span class="text-blue-600">Souq</span></span>
-                    <span class="text-[10px] text-emerald-600 font-bold block">سوق الكويت والخليج</span>
+                    <span class="text-xl font-black text-slate-900 tracking-tight block leading-tight">Souqly<span class="text-amber-500">KW</span></span>
+                    <span class="text-[10px] text-blue-600 font-bold block">سوقلي كويت • المنصة الأولى</span>
                 </div>
             </a>
 

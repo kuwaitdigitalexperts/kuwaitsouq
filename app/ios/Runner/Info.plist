@@ -7,7 +7,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>KuwaitSouq</string>
+	<string>SouqlyKW</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -15,7 +15,7 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>KuwaitSouq</string>
+	<string>SouqlyKW</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
@@ -52,13 +52,13 @@
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>NSCameraUsageDescription</key>
-	<string>KuwaitSouq requires access to your camera to take photos and videos of items you want to list for sale.</string>
+	<string>SouqlyKW requires access to your camera to take photos and videos of items you want to list for sale.</string>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>KuwaitSouq requires access to your microphone when recording video for your advertisements.</string>
+	<string>SouqlyKW requires access to your microphone when recording video for your advertisements.</string>
 	<key>NSPhotoLibraryAddUsageDescription</key>
-	<string>KuwaitSouq requires access to save photos to your photo library.</string>
+	<string>SouqlyKW requires access to save photos to your photo library.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>KuwaitSouq requires access to your photo library to select photos for your advertisements.</string>
+	<string>SouqlyKW requires access to your photo library to select photos for your advertisements.</string>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>

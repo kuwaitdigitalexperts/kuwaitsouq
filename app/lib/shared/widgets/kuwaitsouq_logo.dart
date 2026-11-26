@@ -64,11 +64,11 @@ class KuwaitSouqLogo extends StatelessWidget {
                   ),
                   alignment: Alignment.center,
                   child: Text(
-                    'KS',
+                    'SKW',
                     style: TextStyle(
                       color: Colors.white,
                       fontWeight: FontWeight.w900,
-                      fontSize: iconSize * 0.45,
+                      fontSize: iconSize * 0.4,
                     ),
                   ),
                 );
@@ -85,7 +85,7 @@ class KuwaitSouqLogo extends StatelessWidget {
               text: TextSpan(
                 children: [
                   TextSpan(
-                    text: 'Kuwait',
+                    text: 'Souqly',
                     style: TextStyle(
                       color: isWhite ? Colors.white : const Color(0xFF0F172A),
                       fontWeight: FontWeight.w900,
@@ -95,9 +95,9 @@ class KuwaitSouqLogo extends StatelessWidget {
                     ),
                   ),
                   TextSpan(
-                    text: 'Souq',
+                    text: 'KW',
                     style: TextStyle(
-                      color: isWhite ? const Color(0xFF60A5FA) : const Color(0xFF2563EB),
+                      color: const Color(0xFFEA580C),
                       fontWeight: FontWeight.w900,
                       fontSize: fontSize * 0.85,
                       letterSpacing: -0.5,
@@ -111,9 +111,9 @@ class KuwaitSouqLogo extends StatelessWidget {
               Padding(
                 padding: const EdgeInsets.only(top: 1.0),
                 child: Text(
-                  'سوق الكويت الأول',
+                  'سوقلي كويت • المنصة الأولى',
                   style: TextStyle(
-                    color: isWhite ? const Color(0xFF34D399) : const Color(0xFF059669),
+                    color: isWhite ? const Color(0xFFFDBA74) : const Color(0xFFEA580C),
                     fontSize: fontSize * 0.44,
                     fontWeight: FontWeight.w700,
                     letterSpacing: 0.2,

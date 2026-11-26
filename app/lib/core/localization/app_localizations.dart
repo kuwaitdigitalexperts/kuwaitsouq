@@ -16,11 +16,11 @@ class AppLocalizations {
   static final Map<String, Map<String, String>> _localizedValues = {
     'ar': {
       // General & Branding
-      'app_name': 'سوق الكويت',
-      'tagline': 'سوق الكويت الأول - بيع واشتري كل شي',
+      'app_name': 'سوقلي كويت',
+      'tagline': 'سوقلي كويت • بيع واشتري كل شي',
       'all_districts': 'الكويت (جميع المحافظات)',
       'currency_symbol': 'د.ك',
-      'kuwaitsouq': 'سوق الكويت',
+      'kuwaitsouq': 'سوقلي كويت',
 
       // Navigation Bar & Drawer
       'nav_home': 'الرئيسية',
@@ -195,7 +195,7 @@ class AppLocalizations {
       'featured_ads_title': 'أحدث الإعلانات المميزة',
       'kuwait_and_gcc': 'كل الكويت',
       'all_cities': 'كل المناطق',
-      'search_in_kuwaitsouq': 'ابحث في سوق الكويت...',
+      'search_in_kuwaitsouq': 'ابحث في سوقلي كويت...',
       'all_ads_in': 'جميع الإعلانات في',
       'share_copied': 'تم نسخ رابط المشاركة',
       'ad_link_copied': 'تم نسخ رابط الإعلان',
@@ -251,11 +251,11 @@ class AppLocalizations {
     },
     'en': {
       // General & Branding
-      'app_name': 'KuwaitSouq',
-      'tagline': "Kuwait's #1 Classifieds Marketplace",
+      'app_name': 'SouqlyKW',
+      'tagline': "SouqlyKW - Kuwait's #1 Classifieds Marketplace",
       'all_districts': 'Kuwait (All Governorates)',
       'currency_symbol': 'KD',
-      'kuwaitsouq': 'KuwaitSouq',
+      'kuwaitsouq': 'SouqlyKW',
 
       // Navigation Bar & Drawer
       'nav_home': 'Home',
@@ -430,7 +430,7 @@ class AppLocalizations {
       'featured_ads_title': 'Latest Featured Ads',
       'kuwait_and_gcc': 'All Kuwait',
       'all_cities': 'All Areas',
-      'search_in_kuwaitsouq': 'Search KuwaitSouq...',
+      'search_in_kuwaitsouq': 'Search SouqlyKW...',
       'all_ads_in': 'All listings in',
       'share_copied': 'Share link copied to clipboard',
       'ad_link_copied': 'Listing link copied to clipboard',
@@ -466,9 +466,9 @@ class AppLocalizations {
       'featured_badge': 'Featured',
       'first_to_post_msg': 'Be the first to post a listing in this category or country',
       'no_ads_category_msg': 'No matching listings found',
-      'kayishha_title': 'Instant Cash with KuwaitSouq 🚗',
+      'kayishha_title': 'Instant Cash with SouqlyKW 🚗',
       'kayishha_sub': 'Get the best cash offer for your car in minutes',
-      'kayishha_modal_title': 'Instant Cash with KuwaitSouq 🚗',
+      'kayishha_modal_title': 'Instant Cash with SouqlyKW 🚗',
       'kayishha_modal_sub': 'Sell your car instantly and get cash within 24 hours at the highest valuation',
       'car_make': 'Car Make (e.g. Toyota, Land Cruiser)',
       'car_model': 'Model / Trim',
