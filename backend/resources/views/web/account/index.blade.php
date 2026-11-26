@@ -154,7 +154,7 @@
                 <i class="fa-brands fa-whatsapp"></i>
             </button>
             <!-- Email -->
-            <button type="button" onclick="window.location.href='mailto:?subject=KuwaitSouq&body=' + encodeURIComponent(window.location.href)" class="w-10 h-10 rounded-full bg-teal-500 text-white flex items-center justify-center text-sm shadow-xs hover:scale-105 transition">
+            <button type="button" onclick="window.location.href='mailto:?subject=SouqlyKW&body=' + encodeURIComponent(window.location.href)" class="w-10 h-10 rounded-full bg-teal-500 text-white flex items-center justify-center text-sm shadow-xs hover:scale-105 transition">
                 <i class="fa-regular fa-envelope"></i>
             </button>
             <!-- X / Twitter -->
@@ -166,7 +166,7 @@
                 <i class="fa-brands fa-facebook-f"></i>
             </button>
             <!-- More -->
-            <button type="button" onclick="navigator.share ? navigator.share({title: 'KuwaitSouq', url: window.location.href}) : alert('Share dialog')" class="w-10 h-10 rounded-full bg-slate-200 text-slate-600 flex items-center justify-center text-sm shadow-xs hover:scale-105 transition">
+            <button type="button" onclick="navigator.share ? navigator.share({title: 'SouqlyKW', url: window.location.href}) : alert('Share dialog')" class="w-10 h-10 rounded-full bg-slate-200 text-slate-600 flex items-center justify-center text-sm shadow-xs hover:scale-105 transition">
                 <i class="fa-solid fa-ellipsis"></i>
             </button>
         </div>
@@ -329,13 +329,13 @@
     <!-- Footer Information matching Screenshot 10 -->
     <div class="bg-white rounded-2xl border border-slate-200/90 p-4 text-center shadow-xs">
         <div class="flex items-center justify-center gap-2 mb-1">
-            <img src="{{ asset('images/logo_icon.svg') }}" alt="KuwaitSouq" class="w-6 h-6 rounded-md">
-            <span class="text-lg font-black text-slate-900">Kuwait<span class="text-blue-600">Souq</span></span>
+            <img src="{{ asset('images/favicon.png') }}?v=3" alt="SouqlyKW" class="w-6 h-6 rounded-md">
+            <span class="text-lg font-black text-slate-900">Souqly<span class="text-amber-500">KW</span></span>
             <span class="text-xs px-2 py-0.5 bg-blue-100 text-blue-800 rounded-md font-bold">v1.0.0</span>
         </div>
         <div class="text-[10px] text-slate-400 mb-2">{{ ($isRtl ?? true) ? 'رقم الإصدار' : 'Version Number' }}</div>
         <a href="{{ route('home') }}" class="text-xs font-bold text-blue-600 hover:underline flex items-center justify-center gap-1">
-            <span>{{ ($isRtl ?? true) ? 'حول الكويت سوق' : 'About KuwaitSouq' }}</span>
+            <span>{{ ($isRtl ?? true) ? 'حول سوقلي كويت' : 'About SouqlyKW' }}</span>
             <span>&rarr;</span>
         </a>
     </div>

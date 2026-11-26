@@ -20,16 +20,16 @@ class _MainScaffoldState extends State<MainScaffold> {
   static const _routes = ['/', '/messages', '/post-ad', '/listings', '/account'];
 
   void _onTabTapped(int index) async {
-    // If user is a guest, intercept tabs: Chat (1), Post Ad (2), Listings (3), Profile (4)
-    if (index > 0) {
+    // Intercept Tab 2 (Post Ad) for guest users
+    if (index == 2) {
       final auth = context.read<AuthProvider>();
       if (!auth.isAuthenticated) {
         final loggedIn = await AuthBottomSheet.show(context);
-        if (loggedIn != true && mounted) {
-          final refreshedAuth = context.read<AuthProvider>();
-          if (!refreshedAuth.isAuthenticated) {
-            return;
-          }
+        if (loggedIn != true && mounted && !context.read<AuthProvider>().isAuthenticated) {
+          return;
+        }
+        if (mounted) {
+          context.read<AuthProvider>().syncUserSession(context);
         }
       }
     }
@@ -201,40 +201,25 @@ class _MainScaffoldState extends State<MainScaffold> {
             ListTile(
               leading: const Icon(Icons.chat_bubble_outline, color: Color(0xFF2563EB)),
               title: Text(context.tr('nav_chat')),
-              onTap: () async {
+              onTap: () {
                 Navigator.pop(context);
-                final auth = context.read<AuthProvider>();
-                if (!auth.isAuthenticated) {
-                  final loggedIn = await AuthBottomSheet.show(context);
-                  if (loggedIn != true && context.mounted && !context.read<AuthProvider>().isAuthenticated) return;
-                }
-                if (context.mounted) context.go('/messages');
+                context.go('/messages');
               },
             ),
             ListTile(
               leading: const Icon(Icons.article, color: Color(0xFFF59E0B)),
               title: Text(context.tr('nav_my_ads')),
-              onTap: () async {
+              onTap: () {
                 Navigator.pop(context);
-                final auth = context.read<AuthProvider>();
-                if (!auth.isAuthenticated) {
-                  final loggedIn = await AuthBottomSheet.show(context);
-                  if (loggedIn != true && context.mounted && !context.read<AuthProvider>().isAuthenticated) return;
-                }
-                if (context.mounted) context.go('/listings');
+                context.go('/listings');
               },
             ),
             ListTile(
               leading: const Icon(Icons.person, color: Color(0xFF8B5CF6)),
               title: Text(context.tr('nav_account')),
-              onTap: () async {
+              onTap: () {
                 Navigator.pop(context);
-                final auth = context.read<AuthProvider>();
-                if (!auth.isAuthenticated) {
-                  final loggedIn = await AuthBottomSheet.show(context);
-                  if (loggedIn != true && context.mounted && !context.read<AuthProvider>().isAuthenticated) return;
-                }
-                if (context.mounted) context.go('/account');
+                context.go('/account');
               },
             ),
             const Spacer(),

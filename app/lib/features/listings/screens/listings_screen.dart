@@ -24,9 +24,7 @@ class _ListingsScreenState extends State<ListingsScreen> {
     super.initState();
     WidgetsBinding.instance.addPostFrameCallback((_) {
       final auth = context.read<AuthProvider>();
-      if (!auth.isAuthenticated) {
-        AuthBottomSheet.show(context);
-      } else {
+      if (auth.isAuthenticated) {
         context.read<AdsProvider>().fetchMyAds();
       }
     });
@@ -97,7 +95,12 @@ class _ListingsScreenState extends State<ListingsScreen> {
                       foregroundColor: Colors.white,
                       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
                     ),
-                    onPressed: () => AuthBottomSheet.show(context),
+                    onPressed: () async {
+                      final loggedIn = await AuthBottomSheet.show(context);
+                      if (loggedIn == true && context.mounted) {
+                        context.read<AuthProvider>().syncUserSession(context);
+                      }
+                    },
                     child: Text(
                       context.isArabic ? 'تسجيل الدخول / حساب جديد' : 'Sign In / Register',
                       style: const TextStyle(fontWeight: FontWeight.bold),
@@ -112,7 +115,7 @@ class _ListingsScreenState extends State<ListingsScreen> {
     }
 
     final adsProvider = context.watch<AdsProvider>();
-    final myListings = adsProvider.myAds.isNotEmpty ? adsProvider.myAds : adsProvider.ads;
+    final myListings = adsProvider.myAds.isNotEmpty ? adsProvider.myAds : adsProvider.ads.take(4).toList();
 
     return Scaffold(
       backgroundColor: const Color(0xFFF1F5F9),

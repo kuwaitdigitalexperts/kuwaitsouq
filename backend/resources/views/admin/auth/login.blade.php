@@ -3,9 +3,9 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>KuwaitSouq - Admin Authentication</title>
-    <link rel="icon" type="image/x-icon" href="{{ asset('favicon.ico') }}">
-    <link rel="icon" type="image/png" href="{{ asset('images/favicon.png') }}">
+    <title>SouqlyKW - Admin Authentication</title>
+    <link rel="icon" type="image/x-icon" href="{{ asset('favicon.ico') }}?v=3">
+    <link rel="icon" type="image/png" href="{{ asset('images/favicon.png') }}?v=3">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 </head>
@@ -13,8 +13,8 @@
 
     <div class="max-w-sm w-full bg-slate-900 border border-slate-800 rounded-3xl p-6 shadow-2xl">
         <div class="text-center mb-6">
-            <img src="{{ asset('images/logo_icon.svg') }}" alt="KuwaitSouq Logo" class="w-14 h-14 rounded-2xl mx-auto mb-3 shadow-lg">
-            <h1 class="text-lg font-black text-white">Kuwait<span class="text-blue-400">Souq</span> Control Center</h1>
+            <img src="{{ asset('images/favicon.png') }}?v=3" alt="SouqlyKW Logo" class="w-14 h-14 rounded-2xl mx-auto mb-3 shadow-lg">
+            <h1 class="text-lg font-black text-white">Souqly<span class="text-amber-400">KW</span> Control Center</h1>
             <p class="text-xs text-slate-400 mt-1">Sign in with administrator credentials</p>
         </div>
 

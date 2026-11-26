@@ -4,25 +4,30 @@
 
 @section('content')
 <!-- Mobile Top Blue Bar (Visible on mobile only, hidden on desktop) -->
-<div class="md:hidden bg-blue-600 text-white px-4 pt-3.5 pb-3 shadow-sm sticky top-7 z-30">
-    <div class="flex items-center gap-3">
+<div class="md:hidden bg-blue-600 text-white px-4 pt-3 pb-2.5 shadow-sm sticky top-7 z-30">
+    <div class="flex items-center gap-2.5">
+        <!-- Brand Logo on mobile -->
+        <a href="{{ route('home') }}" class="flex-shrink-0 flex items-center gap-1.5 group">
+            <img src="{{ asset('images/favicon.png') }}?v=3" alt="SouqlyKW" class="w-8 h-8 rounded-xl shadow-xs border border-white/20">
+        </a>
+
         <!-- Search Input -->
         <form action="{{ route('home') }}" method="GET" class="flex-1 relative">
             <div class="relative flex items-center">
                 <i class="fa-solid fa-magnifying-glass absolute {{ ($isRtl ?? true) ? 'right-3' : 'left-3' }} text-slate-400 text-sm"></i>
-                <input type="text" name="q" value="{{ request('q') }}" placeholder="{{ ($isRtl ?? true) ? 'ابحث في الكويت سوق...' : 'Search in KuwaitSouq...' }}"
-                    class="w-full bg-white text-slate-800 {{ ($isRtl ?? true) ? 'pr-9 pl-3' : 'pl-9 pr-3' }} py-2 rounded-xl text-xs placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-300 shadow-inner">
+                <input type="text" name="q" value="{{ request('q') }}" placeholder="{{ ($isRtl ?? true) ? 'ابحث في سوقلي كويت...' : 'Search in SouqlyKW...' }}"
+                    class="w-full bg-white text-slate-800 {{ ($isRtl ?? true) ? 'pr-9 pl-3' : 'pl-9 pr-3' }} py-1.5 rounded-xl text-xs placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-300 shadow-inner">
             </div>
         </form>
 
         <!-- Share Icon -->
-        <button type="button" onclick="navigator.share ? navigator.share({title: 'KuwaitSouq', url: window.location.href}) : alert('Share link copied!')" class="text-white hover:text-blue-100 p-1.5 transition">
-            <i class="fa-solid fa-share-nodes text-lg"></i>
+        <button type="button" onclick="navigator.share ? navigator.share({title: 'SouqlyKW', url: window.location.href}) : alert('Share link copied!')" class="text-white hover:text-blue-100 p-1 transition">
+            <i class="fa-solid fa-share-nodes text-base"></i>
         </button>
 
         <!-- Notification Bell -->
-        <button type="button" class="text-white hover:text-blue-100 p-1.5 transition">
-            <i class="fa-solid fa-bell text-lg"></i>
+        <button type="button" class="text-white hover:text-blue-100 p-1 transition">
+            <i class="fa-solid fa-bell text-base"></i>
         </button>
     </div>
 </div>

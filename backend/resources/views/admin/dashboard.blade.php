@@ -5,7 +5,7 @@
 @section('content')
 <div class="mb-6 flex items-center justify-between">
     <div>
-        <h1 class="text-xl font-black text-white">KuwaitSouq Dashboard</h1>
+        <h1 class="text-xl font-black text-white">SouqlyKW Dashboard</h1>
         <p class="text-xs text-slate-400 mt-0.5">Overview of Gulf countries, listings, filters, and sellers</p>
     </div>
 

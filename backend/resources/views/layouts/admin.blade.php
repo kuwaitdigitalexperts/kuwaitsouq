@@ -3,9 +3,9 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>KuwaitSouq Admin - @yield('title', 'Control Center')</title>
-    <link rel="icon" type="image/x-icon" href="{{ asset('favicon.ico') }}">
-    <link rel="icon" type="image/png" href="{{ asset('images/favicon.png') }}">
+    <title>SouqlyKW Admin - @yield('title', 'Control Center')</title>
+    <link rel="icon" type="image/x-icon" href="{{ asset('favicon.ico') }}?v=3">
+    <link rel="icon" type="image/png" href="{{ asset('images/favicon.png') }}?v=3">
 
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -19,9 +19,9 @@
         <div>
             <!-- Logo & Brand -->
             <div class="flex items-center gap-3 px-2 py-3 mb-6 border-b border-slate-800">
-                <img src="{{ asset('images/logo_icon.svg') }}" alt="KuwaitSouq Logo" class="w-9 h-9 rounded-xl shadow">
+                <img src="{{ asset('images/favicon.png') }}?v=3" alt="SouqlyKW Logo" class="w-9 h-9 rounded-xl shadow">
                 <div>
-                    <h1 class="font-black text-sm text-white tracking-wide">Kuwait<span class="text-blue-400">Souq</span></h1>
+                    <h1 class="font-black text-sm text-white tracking-wide">Souqly<span class="text-amber-400">KW</span></h1>
                     <span class="text-[10px] text-emerald-400 font-bold uppercase tracking-wider">Admin Panel</span>
                 </div>
             </div>

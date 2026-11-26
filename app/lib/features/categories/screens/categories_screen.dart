@@ -80,10 +80,6 @@ class _CategoriesScreenState extends State<CategoriesScreen> {
       _selectedCategorySlug = widget.categorySlug!;
     }
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      final auth = context.read<AuthProvider>();
-      if (!auth.isAuthenticated) {
-        AuthBottomSheet.show(context);
-      }
       context.read<AdsProvider>().fetchAds();
     });
   }

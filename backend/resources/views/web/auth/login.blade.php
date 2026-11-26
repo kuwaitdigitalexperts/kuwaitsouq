@@ -7,11 +7,11 @@
     <!-- Brand Title -->
     <div class="text-center mb-6 flex flex-col items-center">
         <a href="{{ route('home') }}" class="inline-block mb-2 group">
-            <img src="{{ asset('images/logo_icon.svg') }}" alt="KuwaitSouq" class="w-16 h-16 rounded-2xl mx-auto shadow-md group-hover:scale-105 transition">
+            <img src="{{ asset('images/favicon.png') }}?v=3" alt="SouqlyKW" class="w-16 h-16 rounded-2xl mx-auto shadow-md group-hover:scale-105 transition">
         </a>
-        <h1 class="text-2xl font-black text-slate-900">Kuwait<span class="text-blue-600">Souq</span></h1>
-        <p class="text-xs text-emerald-600 font-bold mt-0.5">سوق الكويت والخليج</p>
-        <p class="text-[11px] text-slate-400 mt-1">{{ ($isRtl ?? true) ? 'أهلاً بك في منصة الإعلانات الأولى' : 'Welcome to Gulf marketplace' }}</p>
+        <h1 class="text-2xl font-black text-slate-900">Souqly<span class="text-amber-500">KW</span></h1>
+        <p class="text-xs text-blue-600 font-bold mt-0.5">سوقلي كويت • المنصة الأولى</p>
+        <p class="text-[11px] text-slate-400 mt-1">{{ ($isRtl ?? true) ? 'أهلاً بك في منصة الإعلانات الأولى' : 'Welcome to SouqlyKW marketplace' }}</p>
     </div>
 
     @if($errors->any())

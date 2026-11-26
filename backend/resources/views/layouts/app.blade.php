@@ -5,9 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>{{ config('app.name', 'SouqlyKW') }} - @yield('title', 'Marketplace')</title>
-    <link rel="icon" type="image/x-icon" href="{{ asset('favicon.ico') }}">
-    <link rel="icon" type="image/png" href="{{ asset('images/favicon.png') }}">
-    <link rel="apple-touch-icon" href="{{ asset('images/logo_square.png') }}">
+    <link rel="icon" type="image/x-icon" href="{{ asset('favicon.ico') }}?v=3">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('favicon.png') }}?v=3">
+    <link rel="icon" type="image/png" sizes="192x192" href="{{ asset('images/favicon.png') }}?v=3">
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('images/logo_square.png') }}?v=3">
 
     <!-- Google Fonts (Cairo & Inter) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -105,7 +106,7 @@
         <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-6">
             <!-- Brand Logo -->
             <a href="{{ route('home') }}" class="flex items-center gap-3 flex-shrink-0 group">
-                <img src="{{ asset('images/favicon.png') }}" alt="SouqlyKW Logo" class="w-10 h-10 rounded-xl shadow-xs group-hover:scale-105 transition">
+                <img src="{{ asset('images/favicon.png') }}?v=3" alt="SouqlyKW Logo" class="w-10 h-10 rounded-xl shadow-xs group-hover:scale-105 transition">
                 <div>
                     <span class="text-xl font-black text-slate-900 tracking-tight block leading-tight">Souqly<span class="text-amber-500">KW</span></span>
                     <span class="text-[10px] text-blue-600 font-bold block">سوقلي كويت • المنصة الأولى</span>
@@ -183,16 +184,16 @@
         <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8 text-xs text-slate-600">
             <div>
                 <div class="flex items-center gap-2.5 mb-3">
-                    <img src="{{ asset('images/logo_icon.svg') }}" alt="KuwaitSouq Logo" class="w-8 h-8 rounded-lg shadow-xs">
+                    <img src="{{ asset('images/favicon.png') }}?v=3" alt="SouqlyKW Logo" class="w-8 h-8 rounded-lg shadow-xs">
                     <div>
-                        <span class="text-lg font-black text-slate-900 block leading-tight">Kuwait<span class="text-blue-600">Souq</span></span>
-                        <span class="text-[9.5px] text-emerald-600 font-bold block">سوق الكويت والخليج</span>
+                        <span class="text-lg font-black text-slate-900 block leading-tight">Souqly<span class="text-amber-500">KW</span></span>
+                        <span class="text-[9.5px] text-blue-600 font-bold block">سوقلي كويت • المنصة الأولى</span>
                     </div>
                 </div>
                 <p class="text-slate-500 leading-relaxed mb-3">
                     {{ ($isRtl ?? true) ? 'المنصة الرائدة للإعلانات المبوبة في الكويت ودول الخليج العربي. بيع واشترِ السيارات، العقارات، الإلكترونيات والمزيد.' : 'Leading classifieds platform for Kuwait and GCC countries. Buy and sell autos, property, electronics, and more.' }}
                 </p>
-                <div class="text-[11px] text-slate-400">© {{ date('Y') }} KuwaitSouq. All rights reserved.</div>
+                <div class="text-[11px] text-slate-400">© {{ date('Y') }} SouqlyKW. All rights reserved.</div>
             </div>
 
             <div>

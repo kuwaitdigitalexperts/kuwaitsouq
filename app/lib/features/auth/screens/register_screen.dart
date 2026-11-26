@@ -35,7 +35,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
     if (!mounted) return;
     if (ok) {
       try {
-        context.read<AdsProvider>().fetchAds();
+        context.read<AuthProvider>().syncUserSession(context);
       } catch (_) {}
       final from = GoRouterState.of(context).uri.queryParameters['from'];
       if (from != null && from.isNotEmpty) {
@@ -77,7 +77,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
       if (!mounted) return;
       if (ok) {
         try {
-          context.read<AdsProvider>().fetchAds();
+          context.read<AuthProvider>().syncUserSession(context);
         } catch (_) {}
         if (Navigator.of(context).canPop()) {
           Navigator.of(context).pop(true);

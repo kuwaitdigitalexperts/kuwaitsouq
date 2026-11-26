@@ -22,9 +22,7 @@ class _ConversationsScreenState extends State<ConversationsScreen> {
     super.initState();
     WidgetsBinding.instance.addPostFrameCallback((_) {
       final auth = context.read<AuthProvider>();
-      if (!auth.isAuthenticated) {
-        AuthBottomSheet.show(context);
-      } else {
+      if (auth.isAuthenticated) {
         context.read<ChatProvider>().fetchMessages();
       }
     });
@@ -97,7 +95,12 @@ class _ConversationsScreenState extends State<ConversationsScreen> {
                       foregroundColor: Colors.white,
                       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
                     ),
-                    onPressed: () => AuthBottomSheet.show(context),
+                    onPressed: () async {
+                      final loggedIn = await AuthBottomSheet.show(context);
+                      if (loggedIn == true && context.mounted) {
+                        context.read<AuthProvider>().syncUserSession(context);
+                      }
+                    },
                     child: Text(
                       isArabic ? 'تسجيل الدخول / حساب جديد' : 'Sign In / Register',
                       style: const TextStyle(fontWeight: FontWeight.bold),

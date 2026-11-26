@@ -212,6 +212,14 @@ class AdsProvider extends ChangeNotifier {
     }
   }
 
+  /// Clears user-specific session data on logout
+  void clearUserData() {
+    _myAds = [];
+    _favorites = [];
+    _favoriteIds.clear();
+    notifyListeners();
+  }
+
   // Boost Ad
   Future<bool> boostAd(int adId) async {
     try {

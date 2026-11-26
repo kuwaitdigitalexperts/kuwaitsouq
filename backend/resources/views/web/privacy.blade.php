@@ -59,7 +59,7 @@
             <span>{{ ($isRtl ?? true) ? '2. الأذونات المطلوبة في التطبيق' : '2. Device Permissions Required' }}</span>
         </h3>
         <p class="text-sm text-slate-600">
-            {{ ($isRtl ?? true) ? 'يطلب التطبيق فقط الأذونات الضرورية لتقديم الخدمة الأساسية:' : 'The KuwaitSouq app requests only permissions necessary for its core features:' }}
+            {{ ($isRtl ?? true) ? 'يطلب التطبيق فقط الأذونات الضرورية لتقديم الخدمة الأساسية:' : 'The SouqlyKW app requests only permissions necessary for its core features:' }}
         </p>
         <ul class="list-disc list-inside space-y-2 text-sm text-slate-600">
             <li><strong>{{ ($isRtl ?? true) ? 'الكاميرا (Camera):' : 'Camera:' }}</strong> {{ ($isRtl ?? true) ? 'لالتقاط صور ومقاطع فيديو مباشرة للسلع والمنتجات المراد عرضها للبيع.' : 'To capture live photos and videos of items you want to list for sale.' }}</li>

@@ -75,7 +75,7 @@ class _LoginScreenState extends State<LoginScreen> {
 
   void _navigateAfterAuth() {
     try {
-      context.read<AdsProvider>().fetchAds();
+      context.read<AuthProvider>().syncUserSession(context);
     } catch (_) {}
 
     final from = GoRouterState.of(context).uri.queryParameters['from'];

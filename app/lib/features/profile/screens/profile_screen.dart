@@ -322,7 +322,12 @@ class ProfileScreen extends StatelessWidget {
                     ),
                     const SizedBox(height: 16),
                     ElevatedButton.icon(
-                      onPressed: () => AuthBottomSheet.show(context),
+                      onPressed: () async {
+                        final loggedIn = await AuthBottomSheet.show(context);
+                        if (loggedIn == true && context.mounted) {
+                          context.read<AuthProvider>().syncUserSession(context);
+                        }
+                      },
                       icon: const Icon(Icons.login, size: 18),
                       label: Text(
                         context.tr('sign_in_or_register'),
@@ -707,7 +712,7 @@ class ProfileScreen extends StatelessWidget {
                           ),
                         );
                         if (confirm == true) {
-                          await auth.logout();
+                          await auth.logout(context);
                           if (context.mounted) {
                             ScaffoldMessenger.of(context).showSnackBar(
                               SnackBar(

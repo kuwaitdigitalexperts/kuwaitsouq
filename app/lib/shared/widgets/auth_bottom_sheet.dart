@@ -102,7 +102,7 @@ class _AuthSheetContentState extends State<_AuthSheetContent> {
 
       if (ok) {
         try {
-          context.read<AdsProvider>().fetchAds();
+          auth.syncUserSession(context);
         } catch (_) {}
 
         Navigator.of(context).pop(true);
@@ -185,7 +185,7 @@ class _AuthSheetContentState extends State<_AuthSheetContent> {
 
         if (ok) {
           try {
-            context.read<AdsProvider>().fetchAds();
+            auth.syncUserSession(context);
           } catch (_) {}
 
           Navigator.of(context).pop(true);
